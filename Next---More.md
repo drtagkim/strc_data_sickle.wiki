@@ -5,5 +5,5 @@
 # Yelp review
 * Next:a[class*="next-link"]
 
-# Expedia Review (More)
+# Expedia review (More)
 * Next:button[class*="more-reviews-button"]
