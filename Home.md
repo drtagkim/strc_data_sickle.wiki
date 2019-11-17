@@ -2,4 +2,4 @@
 
 ***
 
-<a href="http://strc.khu.ac.kr/" target="_blank">스마트 관광연구소</a>
+* [스마트 관광연구소 홈페이지](http://strc.khu.ac.kr/)
