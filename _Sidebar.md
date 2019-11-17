@@ -10,5 +10,8 @@
 * [HTML Tutorial](https://www.w3schools.com/html/)
 * [CSS Tutorial](https://www.w3schools.com/css/default.asp)
 * [CSS Selctor](https://www.w3schools.com/cssref/css_selectors.asp)
+
+***
+
 * [Learning R in DataCamp](https://www.datacamp.com/courses/free-introduction-to-r)
 * [R Web Scrapping Tutorial with Revest](https://www.datacamp.com/community/tutorials/r-web-scraping-rvest)
