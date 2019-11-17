@@ -1,3 +1,12 @@
+* [R Download](https://cran.r-project.org/bin/windows/base/)
+* [R Studio Download](https://rstudio.com/products/rstudio/download/)
+* [Visual Studio Code](https://code.visualstudio.com/)
+* [Notepad++](https://notepad-plus-plus.org/downloads/)
+* [7-Zip](https://www.7-zip.org/)
+* [Lightshot](https://app.prntscr.com/en/index.html)
+
+***
+
 * [HTML Tutorial](https://www.w3schools.com/html/)
 * [CSS Tutorial](https://www.w3schools.com/css/default.asp)
 * [CSS Selctor](https://www.w3schools.com/cssref/css_selectors.asp)
