@@ -1,1 +1,1 @@
-Welcome to the strc_data_sickle wiki!
+1. [[웹 데이터를 수집하기 위한 방법]]
