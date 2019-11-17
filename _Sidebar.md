@@ -1,2 +1,2 @@
-* [CSS Selctor](https://www.w3schools.com/cssref/css_selectors.asp){:target="_blank"}
-* [R Web Scrapping Tutorial with Revest](https://www.datacamp.com/community/tutorials/r-web-scraping-rvest){:target="_blank" rel="noopener"}
+* [CSS Selctor](https://www.w3schools.com/cssref/css_selectors.asp)
+* [R Web Scrapping Tutorial with Revest](https://www.datacamp.com/community/tutorials/r-web-scraping-rvest)
