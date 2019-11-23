@@ -15,3 +15,7 @@
 
 * [Learning R in DataCamp](https://www.datacamp.com/courses/free-introduction-to-r)
 * [R Web Scrapping Tutorial with Revest](https://www.datacamp.com/community/tutorials/r-web-scraping-rvest)
+
+***
+
+* [Extension: CSS Selector Helper](https://chrome.google.com/webstore/detail/css-selector-helper-for-c/gddgceinofapfodcekopkjjelkbjodin?hl=ko&utm_source=chrome-ntp-launcher)
