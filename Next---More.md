@@ -1,7 +1,10 @@
 # Tripadvisor review
+## Restaurant
 * Next:a[class*="nav next taLnk"]
 * More:div[class*="reviews_text_summary_hsx"] div > p > span
-
+## Hotel
+* Next:a[class*="nav next"]
+* More:span[class*="location-review-review-list-parts-ExpandableReview__cta"]
 # Yelp review
 * Next:a[class*="next-link"]
 
